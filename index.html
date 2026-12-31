@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#03040b">
+  <meta name="description" content="Flowers grew instead — an endless generative flower-and-heart animation.">
+  <title>flowers grew instead</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="stage" aria-label="An endless generative animation of spider lilies, a blue heart and branching flower roads">
+    <canvas id="art"></canvas>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+    <div class="intro" id="intro">
+      <span class="eyebrow">AN ENDLESS GENERATIVE LOOP</span>
+      <h1>flowers grew<br><i>instead</i></h1>
+      <span class="sub">a breath · a heartbeat · a thousand beginnings</span>
+    </div>
+    <div class="hud">
+      <span class="live"><i></i> INFINITE</span>
+      <button id="sound" type="button" aria-label="Toggle ambient sound" title="Ambient sound">SOUND OFF</button>
+      <button id="pause" type="button" aria-label="Pause animation" title="Pause animation">PAUSE</button>
+      <button id="full" type="button" aria-label="Toggle fullscreen" title="Fullscreen">FULLSCREEN</button>
+    </div>
+    <div class="phase" id="phase">THE FIRST BREATH</div>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
